@@ -13,4 +13,4 @@ Over the past three weeks, our team has completed all components of the first th
 
 ### Milestone 3 - Completed by April 4th 
 - Our mapping tool was selected. We chose Bowtie2, installed it, and implemented it into our code. 
-
+- Installed SAMTools to get ahead in implementing into the code.
