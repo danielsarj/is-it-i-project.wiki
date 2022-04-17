@@ -65,7 +65,9 @@ docker cp fastq_files.txt isiti:/
 docker cp IsItI_main.py isiti:/
 ```
 
-Alongside the input files, make sure to copy the `IsItI_main.py` script into the Docker container as well. Now that all files are in there, we can attach to the container.
+Alongside the input files, make sure to copy the `IsItI_main.py` script into the Docker container as well (as shown above). 
+
+Now that all files are in there, we can attach to the container.
 
 ```
 docker attach isiti
